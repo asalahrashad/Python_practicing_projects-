@@ -7,7 +7,9 @@ authors = [
     { name = "Ahmed Salah Rashad", email = "asalahrash4d@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "cryptography>=51.0.0",
+]
 
 [project.scripts]
 python-practicing-projects = "python_practicing_projects:main"

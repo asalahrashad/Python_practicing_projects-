@@ -2,6 +2,7 @@ import random
 import sys
 import yaml
 
+
 # 1. Load and parse the YAML file safely
 try:
     with open("questions.yaml", "r", encoding="utf-8") as file:
